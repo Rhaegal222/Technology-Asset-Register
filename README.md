@@ -15,6 +15,8 @@ This repository contains public-safe summaries and references. Implementation, p
 - [Technology maturity model](docs/MATURITY_MODEL.md)
 - [Evidence and publication policy](docs/EVIDENCE_POLICY.md)
 - [Operational acceptance gates](docs/OPERATIONAL_GATES.md)
+- [Asset integration protocol](docs/ASSET_INTEGRATION_PROTOCOL.md)
+- [Asset intake template](templates/ASSET_INTAKE.md)
 - [Maintenance and governance](docs/GOVERNANCE.md)
 - [Agent instructions](AGENTS.md)
 - [Change log](CHANGELOG.md)

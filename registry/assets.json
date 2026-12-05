@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "method_version": "1.0",
   "snapshot_date": "2026-12-05",
   "assets": [
@@ -46,7 +46,14 @@
         "No current build, test, staging, operational use or independent review verified by this registry",
         "Source-project release and security gates remain binding"
       ],
-      "record": "TA-001.md"
+      "record": "TA-001.md",
+      "admission_status": "ADMITTED",
+      "admission_authority": "Owner-requested initial registry bootstrap; documentation scope",
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "license": null,
+      "relationships": []
     }
-  ]
+  ],
+  "integration_protocol_version": "1.0"
 }

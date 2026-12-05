@@ -9,3 +9,6 @@
 - No implementation, merging, release, credential acquisition, security-gate override or access to private systems authorized by a registry task. Respect source-project rules.
 - Deduplicate new issues, identify finite acceptance criteria, distinguish actual blockers from missing evidence and record exact refs. Do not assert delivery, acknowledgement or certification without evidence.
 - Review added lines for public disclosure before commit. Independent acceptance and source-owner release authorization are separate. Do not change the license or visibility of other repositories.
+
+## Mandatory asset integration protocol
+Read [AIP v1.0](docs/ASSET_INTEGRATION_PROTOCOL.md) before proposing any admission, update or retirement. Use the intake and PR templates, perform deduplication and disclosure/rights review before public publication, preserve permanent IDs, distinguish admission from maturity, and update JSON, inventory, individual record and changelog atomically. Do not self-approve independent acceptance. Routine registry integration requires reviewed PR and owner/delegated approval; owner-requested documentation/bootstrap exception is scoped and recorded. No source-product changes are implied.
