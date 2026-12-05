@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "method_version": "1.0",
+  "snapshot_date": "2026-12-05",
+  "assets": [
+    {
+      "id": "TA-001",
+      "name": "VaultFlow",
+      "repository": "https://github.com/Rhaegal222/VaultFlow",
+      "asset_type": "financial_software",
+      "scope": "product readiness; documentation review only",
+      "source_ref": "a40d97ab050410151fb3c4aef1055e8c91ac769a",
+      "observed_at": "2026-12-05",
+      "verified_maturity_level": 2,
+      "status": "CONSOLIDATION_PENDING",
+      "independent_reviewer": null,
+      "gates": {
+        "G01": "PASS",
+        "G02": "UNKNOWN",
+        "G03": "BLOCKED",
+        "G04": "BLOCKED",
+        "G05": "UNKNOWN",
+        "G06": "UNKNOWN",
+        "G07": "UNKNOWN",
+        "G08": "UNKNOWN"
+      },
+      "evidence": [
+        {
+          "category": "OBSERVED",
+          "url": "https://github.com/Rhaegal222/VaultFlow/blob/a40d97ab050410151fb3c4aef1055e8c91ac769a/docs/PROJECT_PRODUCT_ROADMAP.md",
+          "claim": "Documented design and acceptance criteria"
+        },
+        {
+          "category": "REPORTED",
+          "url": "https://github.com/Rhaegal222/VaultFlow/blob/a40d97ab050410151fb3c4aef1055e8c91ac769a/docs/PROJECT_STATUS.md",
+          "claim": "Historical scoped implementation and verification observations; not freshly executed"
+        },
+        {
+          "category": "REPORTED",
+          "url": "https://github.com/Rhaegal222/VaultFlow/blob/a40d97ab050410151fb3c4aef1055e8c91ac769a/docs/PROJECT_BACKEND_PROGRESS_METRICS.md",
+          "claim": "Historical backend evidence maturity; not product readiness"
+        }
+      ],
+      "next_gate": "Obtain reproducible core proof of concept and exact integrated workflow evidence",
+      "limitations": [
+        "No current build, test, staging, operational use or independent review verified by this registry",
+        "Source-project release and security gates remain binding"
+      ],
+      "record": "TA-001.md"
+    }
+  ]
+}
