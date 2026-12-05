@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "method_version": "1.0",
   "snapshot_date": "2026-12-05",
   "assets": [
@@ -52,8 +52,97 @@
       "review_status": "PENDING",
       "rights_status": "UNKNOWN",
       "license": null,
-      "relationships": []
+      "relationships": [],
+      "visibility_scope": "PUBLIC_SOURCE",
+      "sources": [
+        {
+          "provider": "GITHUB",
+          "repository": "https://github.com/Rhaegal222/VaultFlow",
+          "ref": "a40d97ab050410151fb3c4aef1055e8c91ac769a",
+          "role": "OBSERVED_PRIMARY"
+        }
+      ],
+      "implementation_stage": "UNKNOWN",
+      "implementation_stage_note": "Historical scoped implementation reports exist; current whole-asset stage not independently established."
+    },
+    {
+      "id": "TA-002",
+      "name": "Restricted software project",
+      "repository": null,
+      "asset_type": "PRODUCT",
+      "scope": "Owner-authorized abstract inventory; source and scope verification retained privately; no public technical claims",
+      "source_ref": null,
+      "observed_at": "2026-12-05",
+      "verified_maturity_level": null,
+      "status": "UNASSESSED",
+      "independent_reviewer": null,
+      "gates": {
+        "G01": "UNKNOWN",
+        "G02": "UNKNOWN",
+        "G03": "UNKNOWN",
+        "G04": "UNKNOWN",
+        "G05": "UNKNOWN",
+        "G06": "UNKNOWN",
+        "G07": "UNKNOWN",
+        "G08": "UNKNOWN"
+      },
+      "evidence": [],
+      "next_gate": "Qualify authorized internal source inventory and obtain disclosure-cleared scoped evidence",
+      "limitations": [
+        "Restricted source details withheld",
+        "No public immutable evidence or functional qualification established"
+      ],
+      "record": "TA-002.md",
+      "admission_status": "ADMITTED",
+      "admission_authority": "Owner-requested abstract inventory; no technical acceptance",
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "license": null,
+      "relationships": [],
+      "visibility_scope": "RESTRICTED_PROJECTION",
+      "sources": [],
+      "implementation_stage": "UNKNOWN",
+      "implementation_stage_note": "Repository discovery is not implementation evidence."
+    },
+    {
+      "id": "TA-003",
+      "name": "Restricted engineering platform",
+      "repository": null,
+      "asset_type": "PLATFORM",
+      "scope": "Owner-authorized abstract inventory; source and scope verification retained privately; no public technical claims",
+      "source_ref": null,
+      "observed_at": "2026-12-05",
+      "verified_maturity_level": null,
+      "status": "UNASSESSED",
+      "independent_reviewer": null,
+      "gates": {
+        "G01": "UNKNOWN",
+        "G02": "UNKNOWN",
+        "G03": "UNKNOWN",
+        "G04": "UNKNOWN",
+        "G05": "UNKNOWN",
+        "G06": "UNKNOWN",
+        "G07": "UNKNOWN",
+        "G08": "UNKNOWN"
+      },
+      "evidence": [],
+      "next_gate": "Qualify authorized internal source inventory and obtain disclosure-cleared scoped evidence",
+      "limitations": [
+        "Restricted source details withheld",
+        "No public immutable evidence or functional qualification established"
+      ],
+      "record": "TA-003.md",
+      "admission_status": "ADMITTED",
+      "admission_authority": "Owner-requested abstract inventory; no technical acceptance",
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "license": null,
+      "relationships": [],
+      "visibility_scope": "RESTRICTED_PROJECTION",
+      "sources": [],
+      "implementation_stage": "UNKNOWN",
+      "implementation_stage_note": "Repository discovery is not implementation evidence."
     }
   ],
-  "integration_protocol_version": "1.0"
+  "integration_protocol_version": "1.1"
 }

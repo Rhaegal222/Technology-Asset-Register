@@ -12,3 +12,6 @@
 
 ## Mandatory asset integration protocol
 Read [AIP v1.0](docs/ASSET_INTEGRATION_PROTOCOL.md) before proposing any admission, update or retirement. Use the intake and PR templates, perform deduplication and disclosure/rights review before public publication, preserve permanent IDs, distinguish admission from maturity, and update JSON, inventory, individual record and changelog atomically. Do not self-approve independent acceptance. Routine registry integration requires reviewed PR and owner/delegated approval; owner-requested documentation/bootstrap exception is scoped and recorded. No source-product changes are implied.
+
+## Multi-provider census
+Apply AIP v1.1 and docs/MULTIPROVIDER_REGISTER.md. Preserve provider-neutral TA IDs; separate internal source inventory from public projection. Do not publish private host/repo identity, ref, evidence, dependency or inferred relationship. Only authorized abstract entries, no maturity promotion from metadata. Exclude personal-data repositories from processing; use actual available tools only and never infer connectivity qualification or admin authority.

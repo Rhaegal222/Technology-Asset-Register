@@ -21,3 +21,6 @@ Metrics: number of registered assets, number assessed, level distribution, gate 
 
 ## Admission and integration authority
 The [Asset Integration Protocol](ASSET_INTEGRATION_PROTOCOL.md) is the normative intake and revision workflow. Admission, evidence review, rights and operational maturity are independent state dimensions. Routine changes follow reviewed PRs; exact approval and public-disclosure authority are required. The initial owner-requested TA-001 bootstrap is retained with explicit limitations. No new release or source integration authority.
+
+## Federated source inventory
+The public register accepts sources from any provider under AIP v1.1. Internal authorized inventory retains source identities, provenance, relationship candidates, evidence and gaps; public projection is separately reviewed. The registry maintainer does not assume infrastructure owner duties. Existing source owners retain code, runtime and release authority.

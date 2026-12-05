@@ -20,3 +20,6 @@ A link to a project does not endorse all its content or certify its history. Do 
 ## Acceptance
 
 Only a scoped positive finding counts toward a gate. Distinguish reported completion, direct observation, executed tests, independent acceptance, current integration and authorized availability. Missing evidence is not evidence that a capability does not exist. Report blocking obligations at a high level without sensitive technical detail. If a record is disputed, mark it and resolve at the owning project; no automatic status promotion.
+
+## Restricted evidence and multiple providers
+A restricted source is never linked or identified in public evidence. Use an authorized sanitized attestation with scoped claim and limitations or explicitly record missing public proof; do not promote from inaccessible proof. Distinguish provider listing observation from branch/source inspection, test execution and runtime validation. Identity/relationship matching follows the multi-provider model; a common name or declared dependency is not proof of equivalence or interoperability.

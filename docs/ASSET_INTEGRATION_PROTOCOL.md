@@ -1,4 +1,4 @@
-# Asset Integration Protocol (AIP) v1.0
+# Asset Integration Protocol (AIP) v1.1
 
 2026-12-05 — owner-requested registry integration rules. This protocol governs admission into the public register, not integration of source code into other products, transfer of ownership, license grants, production deployment or release approval. Source-project authority and stricter gates remain binding.
 
@@ -13,10 +13,10 @@ Do not admit ordinary branches, forks, experiments without a distinct scope, tem
 | ID | Rule | Required evidence or check |
 |---|---|---|
 | AIP-01 | Accountable scope | Asset owner authorization for public admission, description, intended outcome, type, boundaries and exclusions. |
-| AIP-02 | Provenance | Canonical public repository/artifact, exact revision/digest, observation date, and source authority. No moving branch alone as acceptance evidence. |
+| AIP-02 | Provenance | Canonical source/artifact and exact revision/digest in authorized internal inventory; public evidence or approved sanitized attestation only. Restricted abstract entries may explicitly lack public proof and remain unassessed. No moving branch alone as acceptance evidence. |
 | AIP-03 | Rights and licensing | Record ownership/rights verification status, applicable license or unknown, and third-party restrictions. Unverified rights forbid licensing/redistribution claims or reuse approval; do not claim title from Git access. |
 | AIP-04 | Disclosure | Check visibility, metadata, links, content, historical exposure risk and aggregation effects before any public issue, PR, branch, log or commit. Exclude confidential relationships and sensitive findings; private review stays outside the public repo. |
-| AIP-05 | Unique identity | Search current and archived records by canonical source, repository ID where available, aliases, scope and ancestry; use one permanent TA ID per bounded capability. |
+| AIP-05 | Unique identity | Search across providers, current and archived records by source instance/repository ID where available, aliases, scope, ancestry and dependency evidence; use one permanent provider-neutral TA ID per bounded capability. |
 | AIP-06 | Evidence quality | Classify direct observation, actual execution, independent acceptance, reported claims and unknowns. Pin results, scope, limitations, reviewer and date. |
 | AIP-07 | Maturity | Apply cumulative model without rounding up. Unknown is null. Record highest verified scoped level; separate historical component progress, product readiness and release authorization. |
 | AIP-08 | Dependencies | Record constituent/depends-on/derived-from/supersedes relations only when verified and public-safe; do not infer maturity, ownership, authorization or shared commercial identity from a relation. |
@@ -59,3 +59,6 @@ All AIP-01–AIP-12 applicable checks satisfied or explicitly scoped with docume
 ## 8. Existing baseline
 
 TA-001 is the owner-requested initial registry bootstrap. Its verified level remains 2 (documentation scope only); independent product review and rights/license verification are not established. Do not retroactively label it independently accepted or operational. Reconcile under this protocol on the next evidence update. This protocol introduces no new maturity thresholds.
+
+## 9. Multi-provider extension (v1.1)
+[Multi-provider asset registry](MULTIPROVIDER_REGISTER.md) is mandatory. Internal census spans authorized providers and includes unresolved candidates; public registry is a sanitized projection. Owner-authorized abstract entries are permitted when source details are restricted; null maturity and explicit missing public evidence prevent false qualification. No private identity, source URL, pin, relationship or metadata in public issues, PRs or commits. Separate implementation stage, operational status, maturity, admission and rights; cross-provider source reconciliation does not authorize migration or merges. Exclude real-personal-data repositories from agent processing. Reuse existing capabilities before proposing new infrastructure components.
